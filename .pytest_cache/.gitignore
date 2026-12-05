@@ -1,0 +1,13 @@
+# Dataset
+network_intrusion_detection/datasets/raw/
+MachineLearningCVE/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary files
+*.log
+.DS_Store
