@@ -1,0 +1,30 @@
+{
+  "initial_rows": 2830743,
+  "initial_cols": 81,
+  "inf_values_replaced": 4376,
+  "missing_rows_dropped": 2867,
+  "duplicate_rows_dropped": 329691,
+  "final_rows": 2498185,
+  "rows_removed_total": 332558,
+  "pct_rows_retained": 88.2519,
+  "constant_cols_removed": [
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "duplicate_cols_removed": [
+    "SYN Flag Count",
+    "CWE Flag Count",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Fwd Header Length.1",
+    "Subflow Fwd Packets",
+    "Subflow Bwd Packets"
+  ],
+  "invalid_negative_fixes": {}
+}
